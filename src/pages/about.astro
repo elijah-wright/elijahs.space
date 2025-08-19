@@ -1,0 +1,28 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<style>
+			.container {
+				display: flex;
+				width: 100%;
+  				justify-content: center;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<main>
+				<header>
+					<h1>about</h1>
+				</header>
+				<p>18-year-old programmer, ASU '29</p>
+			</main>
+		</div>
+	</body>
+</html>

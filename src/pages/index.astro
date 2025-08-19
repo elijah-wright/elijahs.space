@@ -1,0 +1,34 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+		<style>
+			.container {
+				display: flex;
+				width: 100%;
+  				justify-content: center;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<main>
+				<header>
+					<h1>elijahs.space</h1>
+				</header>
+				<ul>
+					<li><a href="/about">about</a></li>
+					<li><a href="https://blog.elijahs.space">blog</a></li>
+				</ul>
+				<div class="badges">
+					<img src="/badges/redhat.gif"/>
+				</div>
+			</main>
+		</div>
+	</body>
+</html>
